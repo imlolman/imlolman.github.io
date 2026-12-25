@@ -41,7 +41,7 @@ export const profileData: ProfileData = {
     "Google Bug Bounty - $1,600 (2025) - Discovered vulnerability in Firebase Cloud Messaging",
     "WordCamp Delhi 2024 Speaker - Selected as youngest speaker, presented on push notification growth strategies",
     "Scaled Platform - LaraPush serving 10,000+ websites with millions of notifications daily",
-    "Built 100+ Tools - Created Lolman.Tools with privacy-focused, browser-based utilities",
+    "Built 100+ Tools - Created FreeForever Tools with privacy-focused, browser-based utilities",
     "Open Source Contributor - Active contributions to Maccy and 15+ open source projects"
   ],
   projects: [
@@ -52,8 +52,8 @@ export const profileData: ProfileData = {
       techStack: ["Laravel", "PHP", "TypeScript", "JavaScript", "Docker", "MySQL", "Redis", "BullMQ", "Bash", "Linux"]
     },
     {
-      title: "Lolman.Tools",
-      url: "https://lolman.tools",
+      title: "FreeForever Tools",
+      url: "https://freeforever.tools",
       description: "Developed and scaled 100+ free, fast, and privacy-focused tools that run entirely in-browser. Built custom framework for AI-based, Wasm-based, and browser-powered utilities while maintaining consistent UI.",
       techStack: ["Svelte", "TypeScript", "JavaScript", "WebAssembly", "AI Integration"]
     },
@@ -580,13 +580,6 @@ export const profileData: ProfileData = {
       date: "Jan 2025",
       url: "#",
       snippet: "Indian developer Satyam Gupta with his friend Nandan T has been awarded a $1,600 bounty by Google's Security Team after discovering a critical vulnerability in Firebase Cloud Messaging."
-    },
-    {
-      title: "Developer Creates 100+ Privacy-Focused Browser Tools Using Custom Framework",
-      source: "IndieHackers",
-      date: "Feb 2025",
-      url: "https://lolman.tools",
-      snippet: "Software developer Satyam Gupta has launched Lolman.Tools, a collection of over 100 privacy-focused utilities that run entirely in the browser. The platform leverages WebAssembly and AI integration while maintaining a consistent user experience across all tools."
     },
     {
       title: "Young Tech Lead Makes History as Youngest Speaker at WordCamp Delhi 2024",
