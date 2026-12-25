@@ -1437,9 +1437,12 @@ const App: React.FC = () => {
             {activeTab === Tab.NEWS && (
               <div className="max-w-2xl">
                 {profileData.articles.map((article, i) => (
-                  <div
+                  <a
                     key={i}
-                    className="mb-6 border rounded-lg p-4 hover:shadow-sm transition-shadow bg-white"
+                    href={article.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block mb-6 border rounded-lg p-4 hover:shadow-sm transition-shadow bg-white"
                     onClick={() => {
                       posthog?.capture(ANALYTICS_EVENTS.NEWS_ARTICLE_CLICKED, {
                         article_title: article.title,
@@ -1455,7 +1458,7 @@ const App: React.FC = () => {
                     </div>
                     <h3 className="text-[#1a0dab] text-lg hover:underline mb-2 font-medium">{article.title}</h3>
                     <p className="text-sm text-[#4d5156]">{article.snippet}</p>
-                  </div>
+                  </a>
                 ))}
               </div>
             )}
