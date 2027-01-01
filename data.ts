@@ -575,11 +575,39 @@ export const profileData: ProfileData = {
   ],
   articles: [
     {
+      title: "Security Researcher Earns $1,600 Google Bug Bounty for Firebase Vulnerability Discovery",
+      source: "Satyam Gupta",
+      date: "Jan 2025",
+      url: "",
+      snippet: "Indian developer Satyam Gupta with his friend Nandan T has been awarded a $1,600 bounty by Google's Security Team after discovering a critical vulnerability in Firebase Cloud Messaging."
+    },
+    {
       title: "Satyam Gupta: Growth Hacking Secrets at WordCamp Delhi 2024",
       source: "WordCamp Delhi 2024",
       date: "20 Nov 2024",
       url: "https://delhi.wordcamp.org/2024/satyam-gupta-growth-hacking-secrets-at-wordcamp-delhi-2024/",
       snippet: "Official speaker announcement for Satyam Gupta's session on growth hacking at WordCamp Delhi 2024."
+    },
+    {
+      title: "Indian Entrepreneur Details Journey of Scaling SaaS Platform to 10,000+ Users",
+      source: "Satyam Gupta",
+      date: "Jun 2023",
+      url: "",
+      snippet: "Founder Satyam Gupta shares the technical journey behind LaraPush, detailing how he architected and scaled a push notification platform from zero to handling millions of messages daily."
+    },
+    {
+      title: "Satyam Achieves AWS Developer Certification, Expands Cloud Expertise",
+      source: "Satyam Gupta Blog",
+      date: "Jul 2022",
+      url: "",
+      snippet: "After months of preparation and hands-on experience with AWS services, I'm excited to share that I've earned my AWS Certified Developer Associate certification."
+    },
+    {
+      title: "Satyam Begins Cloud Journey with AWS Cloud Practitioner Certification",
+      source: "Satyam Gupta Blog",
+      date: "Apr 2021",
+      url: "",
+      snippet: "I'm thrilled to announce that I've successfully earned my AWS Cloud Practitioner certification! This foundational certification marks the beginning of my cloud computing journey and demonstrates my commitment to building and deploying scalable cloud-based applications."
     }
   ],
   images: [

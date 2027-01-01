@@ -1439,7 +1439,7 @@ const App: React.FC = () => {
                 {profileData.articles.map((article, i) => (
                   <a
                     key={i}
-                    href={article.url}
+                    href={article.url || undefined}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="block mb-6 border rounded-lg p-4 hover:shadow-sm transition-shadow bg-white"
@@ -1456,7 +1456,7 @@ const App: React.FC = () => {
                       <span className="text-xs text-[#202124] font-medium">{article.source}</span>
                       <span className="text-xs text-[#5f6368]">• {article.date}</span>
                     </div>
-                    <h3 className="text-[#1a0dab] text-lg hover:underline mb-2 font-medium">{article.title}</h3>
+                    <h3 className={`text-[#1a0dab] text-lg mb-2 font-medium ${article.url ? 'hover:underline' : ''}`}>{article.title}</h3>
                     <p className="text-sm text-[#4d5156]">{article.snippet}</p>
                   </a>
                 ))}
